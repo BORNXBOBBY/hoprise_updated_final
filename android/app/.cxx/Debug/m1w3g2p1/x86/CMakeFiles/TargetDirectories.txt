@@ -1,0 +1,2 @@
+C:/dayjoy/dayjoy/android/app/.cxx/Debug/m1w3g2p1/x86/CMakeFiles/edit_cache.dir
+C:/dayjoy/dayjoy/android/app/.cxx/Debug/m1w3g2p1/x86/CMakeFiles/rebuild_cache.dir

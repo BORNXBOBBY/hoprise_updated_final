@@ -1,0 +1,77 @@
+name: hoprise
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.1 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  go_router: ^12.1.3
+  image_picker: ^1.0.7
+  flutter_html: ^3.0.0-beta.2
+  font_awesome_flutter: ^10.6.0
+  carousel_slider: ^5.0.0
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  flutter_native_splash: ^2.3.9
+  url_launcher: ^6.2.6
+  connectivity_plus: ^6.0.3
+  dio: ^5.4.0
+  fluttertoast: ^8.2.4
+  google_fonts: ^6.2.1
+  webview_flutter: ^4.9.0
+  file_picker: ^8.0.0+1
+  lottie: ^3.1.2
+  video_player: ^2.9.2
+  curved_navigation_bar: ^1.0.3
+  share_plus: ^10.0.2
+  path_provider: ^2.1.4
+  syncfusion_flutter_charts: ^27.1.48
+  intl: ^0.19.0
+  flutter_svg: ^2.0.10+1
+  flutter_animate: ^4.5.0
+  syncfusion_flutter_xlsio: ^27.1.48
+  device_info_plus: ^10.1.2
+  package_info_plus: ^8.0.0
+  in_app_update: ^4.2.2
+  flutter_otp_text_field: ^1.1.3+2
+  hidden_drawer_menu: ^3.0.1
+  cached_network_image: ^3.3.1
+  flutter_rating_bar: ^4.0.1
+  animated_text_kit: ^4.2.2
+  youtube_player_flutter: ^9.0.1
+  phonepe_payment_sdk: ^2.0.3
+  crypto: ^3.0.5
+  flutter_pdfview: ^1.4.0
+  excel: ^2.0.5
+  flutter_inappwebview: ^6.1.5
+  printing: ^5.13.1
+  pdf: ^3.11.1
+  collection: ^1.18.0
+  flutter_downloader: ^1.11.6
+  firebase_core: ^3.12.1
+  firebase_storage: ^12.4.4
+  cloud_firestore: ^5.6.5
+  cupertino_icons: ^1.0.6
+  open_file: ^3.5.10
+  custom_refresh_indicator: ^4.0.1
+  random_string: ^2.3.1
+  permission_handler: ^11.4.0
+  payu_checkoutpro_flutter: ^1.3.0
+  firebase_messaging: ^15.2.5
+  razorpay_flutter: ^1.3.7
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/

@@ -1,0 +1,5 @@
+<<<<<<< HEAD
+=======
+#include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.debug.xcconfig"
+>>>>>>> 266c71c69cd2b4422c07b586bbe92f7803659b06
+#include "ephemeral/Flutter-Generated.xcconfig"

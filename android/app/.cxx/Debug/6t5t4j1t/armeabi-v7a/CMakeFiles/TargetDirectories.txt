@@ -1,0 +1,2 @@
+C:/dayjoy/dayjoy/android/app/.cxx/Debug/6t5t4j1t/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/dayjoy/dayjoy/android/app/.cxx/Debug/6t5t4j1t/armeabi-v7a/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,2 @@
+C:/src/HopriseAndroidApp/HopriseAndroidApp/android/app/.cxx/RelWithDebInfo/553a56ll/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/src/HopriseAndroidApp/HopriseAndroidApp/android/app/.cxx/RelWithDebInfo/553a56ll/armeabi-v7a/CMakeFiles/rebuild_cache.dir

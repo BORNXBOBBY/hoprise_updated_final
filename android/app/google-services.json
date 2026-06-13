@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "718302670698",
+    "project_id": "dayjoy-pushnotification",
+    "storage_bucket": "dayjoy-pushnotification.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:718302670698:android:c3f0b645c140fc71a6bf13",
+        "android_client_info": {
+          "package_name": "com.hoprise.hoprise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDk98mZWTWc-tL1QyQvKbHmilk2UIx0tU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
